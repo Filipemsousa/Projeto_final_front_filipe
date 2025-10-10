@@ -1,3 +1,8 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
 body {
     background: #00142E;
     height: 100%;
@@ -20,6 +25,8 @@ ul {
 }
 
 header {
+    position: fixed;
+    width: 100%;
     background: #FFFFFF;
     border-bottom: 1px solid #ccc;
     margin-bottom: 10px;
@@ -59,14 +66,23 @@ nav li {
 
 
 footer {
-    padding: 20px;  
+    padding: 20px;
+    display: flex;
+    align-items: center;      
 }
 
 footer div {
     text-decoration: none;
-    display: inline;
+    display: flex;
     float: right;
     margin-right: 40px;
+    order: -1;
+}
+
+.social_links{
+    display: flex;
+    gap: 1.2rem;
+   
 }
 
 .logo_rodape{
